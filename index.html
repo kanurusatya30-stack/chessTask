@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess Board</title>
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#222;
+    }
+
+    .board{
+      width:480px;
+      height:480px;
+      display:grid;
+      grid-template-columns:repeat(8,1fr);
+      border:8px solid #5c4033;
+    }
+
+    .white{
+      background:#f0d9b5;
+      width:60px;
+      height:60px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:35px;
+    }
+
+    .black{
+      background:#b58863;
+      width:60px;
+      height:60px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:35px;
+      color:white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="board">
+
+    <!-- Row 1 -->
+    <div class="white">♜</div>
+    <div class="black">♞</div>
+    <div class="white">♝</div>
+    <div class="black">♛</div>
+    <div class="white">♚</div>
+    <div class="black">♝</div>
+    <div class="white">♞</div>
+    <div class="black">♜</div>
+
+    <!-- Row 2 -->
+    <div class="black">♟</div>
+    <div class="white">♟</div>
+    <div class="black">♟</div>
+    <div class="white">♟</div>
+    <div class="black">♟</div>
+    <div class="white">♟</div>
+    <div class="black">♟</div>
+    <div class="white">♟</div>
+
+    <!-- Empty Rows -->
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+    <div class="black"></div>
+    <div class="white"></div>
+
+    <!-- Row 7 -->
+    <div class="white">♙</div>
+    <div class="black">♙</div>
+    <div class="white">♙</div>
+    <div class="black">♙</div>
+    <div class="white">♙</div>
+    <div class="black">♙</div>
+    <div class="white">♙</div>
+    <div class="black">♙</div>
+
+    <!-- Row 8 -->
+    <div class="black">♖</div>
+    <div class="white">♘</div>
+    <div class="black">♗</div>
+    <div class="white">♕</div>
+    <div class="black">♔</div>
+    <div class="white">♗</div>
+    <div class="black">♘</div>
+    <div class="white">♖</div>
+
+  </div>
+
+</body>
+</html>
